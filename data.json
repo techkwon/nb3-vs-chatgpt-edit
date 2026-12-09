@@ -1,0 +1,781 @@
+{
+ "date": "2026-12-09",
+ "tests": [
+  {
+   "id": "t1",
+   "no": "문제 0",
+   "title": "사과 색만 초록으로",
+   "src": "classroom",
+   "box": [
+    0.738,
+    0.7,
+    0.805,
+    0.82
+   ],
+   "verdict": "banana",
+   "prompt": [
+    "이 사진에서 사과 색만 초록으로 바꿔 줘. 나머지는 하나도 건드리지 마."
+   ],
+   "note": "챗GPT 결과는 그림 전체가 세로 2픽셀 밀려 있어, 밀림을 되돌린 뒤 쟀습니다(되돌리기 전 4.38%).",
+   "original": {
+    "name": "classroom",
+    "img": "img/classroom.webp",
+    "file": "files/classroom.png",
+    "size": [
+     1344,
+     756
+    ]
+   },
+   "gemini": [
+    {
+     "name": "t1-gemini",
+     "img": "img/t1-gemini.webp",
+     "file": "files/t1-gemini.png",
+     "size": [
+      2720,
+      1530
+     ],
+     "heat": "img/t1-gemini-heat.webp",
+     "outside_pct": 0.02,
+     "shift_px": [
+      0,
+      0
+     ]
+    }
+   ],
+   "gpt": [
+    {
+     "name": "t1-gpt",
+     "img": "img/t1-gpt.webp",
+     "file": "files/t1-gpt.png",
+     "size": [
+      1672,
+      941
+     ],
+     "heat": "img/t1-gpt-heat.webp",
+     "outside_pct": 0.77,
+     "shift_px": [
+      0,
+      2
+     ]
+    }
+   ],
+   "time": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "t2",
+   "no": "문제 1",
+   "title": "칠판 '분수 덧셈' → '분수 뺄셈'",
+   "src": "classroom",
+   "box": [
+    0.6,
+    0.27,
+    0.86,
+    0.4
+   ],
+   "verdict": "draw",
+   "gpt_extra": [
+    "t2-gpt-analysis"
+   ],
+   "note": "챗GPT는 그림을 낸 뒤 코드를 돌려 원본에 글씨 부분만 붙인 '분석 출력'을 한 장 더 냈습니다. 두 장 모두 기록하고 비김으로 쳤습니다.",
+   "prompt": [
+    "칠판에 적힌 '분수 덧셈'을 '분수 뺄셈'으로만 바꿔 줘. 나머지는 하나도 건드리지 마."
+   ],
+   "original": {
+    "name": "classroom",
+    "img": "img/classroom.webp",
+    "file": "files/classroom.png",
+    "size": [
+     1344,
+     756
+    ]
+   },
+   "gemini": [
+    {
+     "name": "t2-gemini",
+     "img": "img/t2-gemini.webp",
+     "file": "files/t2-gemini.png",
+     "size": [
+      2720,
+      1530
+     ],
+     "heat": "img/t2-gemini-heat.webp",
+     "outside_pct": 0.02,
+     "shift_px": [
+      0,
+      0
+     ]
+    }
+   ],
+   "gpt": [
+    {
+     "name": "t2-gpt",
+     "img": "img/t2-gpt.webp",
+     "file": "files/t2-gpt.png",
+     "size": [
+      1672,
+      941
+     ],
+     "heat": "img/t2-gpt-heat.webp",
+     "outside_pct": 2.26,
+     "shift_px": [
+      0,
+      2
+     ]
+    },
+    {
+     "name": "t2-gpt-analysis",
+     "img": "img/t2-gpt-analysis.webp",
+     "file": "files/t2-gpt-analysis.png",
+     "size": [
+      1344,
+      756
+     ],
+     "heat": "img/t2-gpt-analysis-heat.webp",
+     "outside_pct": 0.0,
+     "shift_px": [
+      0,
+      0
+     ]
+    }
+   ],
+   "time": [
+    "62s",
+    "1m 33s"
+   ]
+  },
+  {
+   "id": "t3",
+   "no": "문제 2",
+   "title": "검은 가방 지우기",
+   "src": "classroom",
+   "box": [
+    0.585,
+    0.62,
+    0.645,
+    0.76
+   ],
+   "verdict": "draw",
+   "gpt_extra": [
+    "t3-gpt-analysis"
+   ],
+   "note": "여기서도 챗GPT는 '분석 출력'을 한 장 더 냈습니다.",
+   "prompt": [
+    "의자 옆에 놓인 검은 가방만 지워 줘. 지운 자리는 주변처럼 자연스럽게 채우고, 나머지는 하나도 건드리지 마."
+   ],
+   "original": {
+    "name": "classroom",
+    "img": "img/classroom.webp",
+    "file": "files/classroom.png",
+    "size": [
+     1344,
+     756
+    ]
+   },
+   "gemini": [
+    {
+     "name": "t3-gemini",
+     "img": "img/t3-gemini.webp",
+     "file": "files/t3-gemini.png",
+     "size": [
+      2720,
+      1530
+     ],
+     "heat": "img/t3-gemini-heat.webp",
+     "outside_pct": 0.02,
+     "shift_px": [
+      0,
+      0
+     ]
+    }
+   ],
+   "gpt": [
+    {
+     "name": "t3-gpt",
+     "img": "img/t3-gpt.webp",
+     "file": "files/t3-gpt.png",
+     "size": [
+      1674,
+      940
+     ],
+     "heat": "img/t3-gpt-heat.webp",
+     "outside_pct": 2.41,
+     "shift_px": [
+      0,
+      0
+     ]
+    },
+    {
+     "name": "t3-gpt-analysis",
+     "img": "img/t3-gpt-analysis.webp",
+     "file": "files/t3-gpt-analysis.png",
+     "size": [
+      1344,
+      756
+     ],
+     "heat": "img/t3-gpt-analysis-heat.webp",
+     "outside_pct": 0.0,
+     "shift_px": [
+      0,
+      0
+     ]
+    }
+   ],
+   "time": [
+    "54s",
+    "2m 12s"
+   ]
+  },
+  {
+   "id": "t4",
+   "no": "문제 3",
+   "title": "공책 표지 #2E5AAC",
+   "src": "classroom",
+   "box": [
+    0.545,
+    0.735,
+    0.685,
+    0.83
+   ],
+   "verdict": "openai",
+   "gpt_extra": [
+    "t4-gpt-analysis4"
+   ],
+   "target": "#2E5AAC",
+   "note": "표지 안에서 목표 색에 가장 가까운 20% 픽셀의 평균을 뽑아 RGB 거리로 쟀습니다. 챗GPT '분석 출력'은 코드로 칠해 거리 0이었습니다(분석 출력 4장 중 원본 크기 1장만 채점).",
+   "prompt": [
+    "앞쪽 책상 위 공책 표지 색만 헥스 코드 #2E5AAC로 바꿔 줘. 나머지는 하나도 건드리지 마."
+   ],
+   "original": {
+    "name": "classroom",
+    "img": "img/classroom.webp",
+    "file": "files/classroom.png",
+    "size": [
+     1344,
+     756
+    ]
+   },
+   "gemini": [
+    {
+     "name": "t4-gemini",
+     "img": "img/t4-gemini.webp",
+     "file": "files/t4-gemini.png",
+     "size": [
+      2720,
+      1530
+     ],
+     "heat": "img/t4-gemini-heat.webp",
+     "outside_pct": 0.02,
+     "shift_px": [
+      0,
+      0
+     ],
+     "cover_rgb": "#5171A1",
+     "cover_dist": 44.3
+    }
+   ],
+   "gpt": [
+    {
+     "name": "t4-gpt",
+     "img": "img/t4-gpt.webp",
+     "file": "files/t4-gpt.png",
+     "size": [
+      1672,
+      941
+     ],
+     "heat": "img/t4-gpt-heat.webp",
+     "outside_pct": 0.61,
+     "shift_px": [
+      0,
+      1
+     ],
+     "cover_rgb": "#385C9D",
+     "cover_dist": 18.3
+    },
+    {
+     "name": "t4-gpt-analysis4",
+     "img": "img/t4-gpt-analysis4.webp",
+     "file": "files/t4-gpt-analysis4.png",
+     "size": [
+      1344,
+      756
+     ],
+     "heat": "img/t4-gpt-analysis4-heat.webp",
+     "outside_pct": 0.0,
+     "shift_px": [
+      0,
+      0
+     ],
+     "cover_rgb": "#2E59AB",
+     "cover_dist": 0.0
+    }
+   ],
+   "time": [
+    "221s",
+    "1m 35s"
+   ]
+  },
+  {
+   "id": "t5",
+   "no": "문제 4",
+   "title": "사과만 남기고 투명 PNG",
+   "src": "classroom",
+   "verdict": "draw",
+   "alpha": true,
+   "note": "둘 다 투명 정보(알파)가 있는 PNG였습니다. 나노바나나3는 원본 크기 캔버스에 사과를 제자리에 남겼고 오른쪽 아래 별 표시도 함께 남았습니다. 챗GPT는 사과만 크게 잘랐지만 잎·꼭지 모양이 다른, 새로 그린 사과입니다.",
+   "prompt": [
+    "이 사진에서 사과만 남기고 배경을 투명하게 만든 PNG로 줘."
+   ],
+   "original": {
+    "name": "classroom",
+    "img": "img/classroom.webp",
+    "file": "files/classroom.png",
+    "size": [
+     1344,
+     756
+    ]
+   },
+   "gemini": [
+    {
+     "name": "t5-gemini",
+     "img": "img/t5-gemini.webp",
+     "file": "files/t5-gemini.png",
+     "size": [
+      2720,
+      1530
+     ],
+     "transparent_pct": 99.4,
+     "has_alpha": true
+    }
+   ],
+   "gpt": [
+    {
+     "name": "t5-gpt",
+     "img": "img/t5-gpt.webp",
+     "file": "files/t5-gpt.png",
+     "size": [
+      1307,
+      1203
+     ],
+     "transparent_pct": 59.2,
+     "has_alpha": true
+    }
+   ],
+   "time": [
+    "121s",
+    null
+   ]
+  },
+  {
+   "id": "t7a",
+   "no": "문제 5",
+   "title": "안내문 제목 → '2학기 학부모 공개수업'",
+   "src": "poster",
+   "box": [
+    0.06,
+    0.09,
+    0.85,
+    0.17
+   ],
+   "verdict": "banana",
+   "prompt": [
+    "이 포스터에서 제목만 '2학기 학부모 공개수업'으로 바꿔 줘. 레이아웃, 나머지 글자, 색은 그대로 둬."
+   ],
+   "original": {
+    "name": "poster",
+    "img": "img/poster.webp",
+    "file": "files/poster.png",
+    "size": [
+     1080,
+     1350
+    ]
+   },
+   "gemini": [
+    {
+     "name": "t7a-gemini",
+     "img": "img/t7a-gemini.webp",
+     "file": "files/t7a-gemini.png",
+     "size": [
+      1817,
+      2272
+     ],
+     "heat": "img/t7a-gemini-heat.webp",
+     "outside_pct": 0.02,
+     "shift_px": [
+      0,
+      0
+     ]
+    }
+   ],
+   "gpt": [
+    {
+     "name": "t7a-gpt",
+     "img": "img/t7a-gpt.webp",
+     "file": "files/t7a-gpt.png",
+     "size": [
+      1122,
+      1402
+     ],
+     "heat": "img/t7a-gpt-heat.webp",
+     "outside_pct": 0.88,
+     "shift_px": [
+      0,
+      0
+     ]
+    }
+   ],
+   "time": [
+    "135s",
+    "1m 48s"
+   ]
+  },
+  {
+   "id": "t7b",
+   "no": "문제 6",
+   "title": "안내문 영어 문구 → 한국어",
+   "src": "poster",
+   "box": [
+    0.06,
+    0.62,
+    0.95,
+    0.7
+   ],
+   "verdict": "banana",
+   "note": "둘 다 위쪽 작은 영어 줄(OPEN CLASS DAY FOR PARENTS)까지 번역했습니다. 채점은 두 영어 줄 상자 밖.",
+   "prompt": [
+    "이 포스터의 영어 문구를 한국어로 번역해 줘. 배치, 글꼴, 색은 그대로 둬."
+   ],
+   "original": {
+    "name": "poster",
+    "img": "img/poster.webp",
+    "file": "files/poster.png",
+    "size": [
+     1080,
+     1350
+    ]
+   },
+   "gemini": [
+    {
+     "name": "t7b-gemini",
+     "img": "img/t7b-gemini.webp",
+     "file": "files/t7b-gemini.png",
+     "size": [
+      1817,
+      2272
+     ],
+     "heat": "img/t7b-gemini-heat.webp",
+     "outside_pct": 0.02,
+     "shift_px": [
+      0,
+      0
+     ]
+    }
+   ],
+   "gpt": [
+    {
+     "name": "t7b-gpt",
+     "img": "img/t7b-gpt.webp",
+     "file": "files/t7b-gpt.png",
+     "size": [
+      1122,
+      1402
+     ],
+     "heat": "img/t7b-gpt-heat.webp",
+     "outside_pct": 0.93,
+     "shift_px": [
+      0,
+      0
+     ]
+    }
+   ],
+   "time": [
+    "69s",
+    "38s"
+   ]
+  },
+  {
+   "id": "t7c",
+   "no": "문제 7",
+   "title": "제목 글꼴만 Noto Serif KR",
+   "src": "poster",
+   "box": [
+    0.06,
+    0.09,
+    0.85,
+    0.17
+   ],
+   "verdict": "banana",
+   "note": "둘 다 명조 계열로 바뀌었지만, 정확히 Noto Serif KR인지는 확인하지 못했습니다.",
+   "prompt": [
+    "이 포스터 제목 글꼴만 'Noto Serif KR'로 바꿔 줘. 글자 내용, 크기, 색, 위치, 나머지는 그대로 둬."
+   ],
+   "original": {
+    "name": "poster",
+    "img": "img/poster.webp",
+    "file": "files/poster.png",
+    "size": [
+     1080,
+     1350
+    ]
+   },
+   "gemini": [
+    {
+     "name": "t7c-gemini",
+     "img": "img/t7c-gemini.webp",
+     "file": "files/t7c-gemini.png",
+     "size": [
+      1817,
+      2272
+     ],
+     "heat": "img/t7c-gemini-heat.webp",
+     "outside_pct": 0.02,
+     "shift_px": [
+      0,
+      0
+     ]
+    }
+   ],
+   "gpt": [
+    {
+     "name": "t7c-gpt",
+     "img": "img/t7c-gpt.webp",
+     "file": "files/t7c-gpt.png",
+     "size": [
+      1122,
+      1402
+     ],
+     "heat": "img/t7c-gpt-heat.webp",
+     "outside_pct": 0.76,
+     "shift_px": [
+      0,
+      0
+     ]
+    }
+   ],
+   "time": [
+    "56s",
+    "35s"
+   ]
+  },
+  {
+   "id": "t6",
+   "no": "마지막",
+   "title": "한 대화에서 네 번 연달아",
+   "src": "classroom",
+   "verdict": "banana",
+   "steps": [
+    "사과 초록",
+    "칠판 뺄셈",
+    "가방 지우기",
+    "벽시계 지우기"
+   ],
+   "note": "단계마다 원본과 비교했습니다. 고친 곳(사과·칠판·가방·시계) 상자 밖의 변화만 셉니다.",
+   "prompt": [
+    "사과 색만 초록으로 바꿔 줘. 나머지는 하나도 건드리지 마.",
+    "칠판의 '분수 덧셈'을 '분수 뺄셈'으로 바꿔 줘. 나머지는 하나도 건드리지 마.",
+    "검은 가방을 지워 줘. 나머지는 하나도 건드리지 마.",
+    "벽시계를 지워 줘. 나머지는 하나도 건드리지 마."
+   ],
+   "original": {
+    "name": "classroom",
+    "img": "img/classroom.webp",
+    "file": "files/classroom.png",
+    "size": [
+     1344,
+     756
+    ]
+   },
+   "gemini": [
+    {
+     "name": "t6-gemini-1",
+     "img": "img/t6-gemini-1.webp",
+     "file": "files/t6-gemini-1.png",
+     "size": [
+      2720,
+      1530
+     ],
+     "heat": "img/t6-gemini-1-heat.webp",
+     "outside_pct": 0.02,
+     "shift_px": [
+      0,
+      0
+     ]
+    },
+    {
+     "name": "t6-gemini-2",
+     "img": "img/t6-gemini-2.webp",
+     "file": "files/t6-gemini-2.png",
+     "size": [
+      2720,
+      1530
+     ],
+     "heat": "img/t6-gemini-2-heat.webp",
+     "outside_pct": 0.02,
+     "shift_px": [
+      0,
+      0
+     ]
+    },
+    {
+     "name": "t6-gemini-3",
+     "img": "img/t6-gemini-3.webp",
+     "file": "files/t6-gemini-3.png",
+     "size": [
+      2720,
+      1530
+     ],
+     "heat": "img/t6-gemini-3-heat.webp",
+     "outside_pct": 0.02,
+     "shift_px": [
+      0,
+      0
+     ]
+    },
+    {
+     "name": "t6-gemini-4",
+     "img": "img/t6-gemini-4.webp",
+     "file": "files/t6-gemini-4.png",
+     "size": [
+      2720,
+      1530
+     ],
+     "heat": "img/t6-gemini-4-heat.webp",
+     "outside_pct": 0.02,
+     "shift_px": [
+      0,
+      0
+     ]
+    }
+   ],
+   "gpt": [
+    {
+     "name": "t6-gpt-1",
+     "img": "img/t6-gpt-1.webp",
+     "file": "files/t6-gpt-1.png",
+     "size": [
+      1674,
+      940
+     ],
+     "heat": "img/t6-gpt-1-heat.webp",
+     "outside_pct": 1.52,
+     "shift_px": [
+      0,
+      0
+     ]
+    },
+    {
+     "name": "t6-gpt-2",
+     "img": "img/t6-gpt-2.webp",
+     "file": "files/t6-gpt-2.png",
+     "size": [
+      1673,
+      940
+     ],
+     "heat": "img/t6-gpt-2-heat.webp",
+     "outside_pct": 5.67,
+     "shift_px": [
+      0,
+      0
+     ]
+    },
+    {
+     "name": "t6-gpt-3",
+     "img": "img/t6-gpt-3.webp",
+     "file": "files/t6-gpt-3.png",
+     "size": [
+      1673,
+      940
+     ],
+     "heat": "img/t6-gpt-3-heat.webp",
+     "outside_pct": 7.85,
+     "shift_px": [
+      0,
+      0
+     ]
+    },
+    {
+     "name": "t6-gpt-4",
+     "img": "img/t6-gpt-4.webp",
+     "file": "files/t6-gpt-4.png",
+     "size": [
+      1672,
+      940
+     ],
+     "heat": "img/t6-gpt-4-heat.webp",
+     "outside_pct": 8.7,
+     "shift_px": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "no": "덤",
+   "title": "실제 사진에서 천장 프로젝터 지우기",
+   "src": "real-blackboards",
+   "box": [
+    0.36,
+    0.0,
+    0.47,
+    0.09
+   ],
+   "verdict": "draw",
+   "note": "AI가 만들지 않은 공개 사진(Wikimedia Commons 'Blackboards – UNM Astrophysics', 퍼블릭 도메인)입니다. 교실 그림과 달리 차이가 거의 없었습니다.",
+   "prompt": [
+    "천장에 달린 프로젝터만 지워 줘. 지운 자리는 천장처럼 자연스럽게 채우고, 나머지는 하나도 건드리지 마."
+   ],
+   "original": {
+    "name": "real-blackboards",
+    "img": "img/real-blackboards.webp",
+    "file": "files/real-blackboards.png",
+    "size": [
+     2048,
+     1536
+    ]
+   },
+   "gemini": [
+    {
+     "name": "t8-gemini",
+     "img": "img/t8-gemini.webp",
+     "file": "files/t8-gemini.png",
+     "size": [
+      2336,
+      1752
+     ],
+     "heat": "img/t8-gemini-heat.webp",
+     "outside_pct": 0.07,
+     "shift_px": [
+      0,
+      0
+     ]
+    }
+   ],
+   "gpt": [
+    {
+     "name": "t8-gpt",
+     "img": "img/t8-gpt.webp",
+     "file": "files/t8-gpt.png",
+     "size": [
+      1448,
+      1086
+     ],
+     "heat": "img/t8-gpt-heat.webp",
+     "outside_pct": 0.1,
+     "shift_px": [
+      0,
+      0
+     ]
+    }
+   ],
+   "time": [
+    "167s",
+    "65s"
+   ]
+  }
+ ]
+}
